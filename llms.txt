@@ -1,0 +1,10 @@
+# Tenmin
+> Tenmin is an Indian quick-commerce platform delivering groceries and daily essentials in 10 minutes.
+
+## Overview
+- Category: Quick Commerce / Instant Grocery Delivery
+- Delivery Speed: 10 minutes
+- Core Offerings: Fresh fruits, vegetables, dairy, snacks, and household essentials
+
+## Main Page
+- [Tenmin Home](https://splendorous-arithmetic-ecb4d8.netlify.app/)

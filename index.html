@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tenmin – 10-Minute Quick Commerce & Grocery Delivery in India</title>
+<meta name="description" content="Tenmin is a quick-commerce platform delivering fresh groceries, daily essentials, and snacks in 10 minutes across major Indian cities.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f2fbf5;--card:#fff;--ink:#0a2e22;--mute:#4d6b5f;--g:#00a651;--gd:#007a3d;--y:#ffd23f;--line:#d3e8dc;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07150f;--card:#0f2419;--ink:#eaf7ef;--mute:#9bb9aa;--g:#2bd47d;--gd:#7af0b0;--line:#1d3a2b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#07150f;--card:#0f2419;--ink:#eaf7ef;--mute:#9bb9aa;--g:#2bd47d;--gd:#7af0b0;--line:#1d3a2b;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Bricolage Grotesque",system-ui,sans-serif;padding-bottom:70px}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,8vw,5rem)}h2{font-size:clamp(1.7rem,4.5vw,2.8rem)}h3{font-size:1.1rem;letter-spacing:0}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}
+.w{max-width:1100px;margin:auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:14px;height:60px}
+.logo{font-weight:800;font-size:1.5rem;text-decoration:none;color:var(--g)}
+.logo b{background:var(--y);color:#0a2e22;border-radius:8px;padding:0 6px;margin-left:2px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:8px 12px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a.on{background:var(--g);color:#fff}
+.cartbtn{border:0;background:var(--ink);color:var(--bg);font:inherit;font-weight:600;border-radius:99px;padding:9px 16px;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.btn{display:inline-block;border:0;background:var(--g);color:#fff;font:inherit;font-weight:700;border-radius:99px;padding:13px 24px;cursor:pointer;text-decoration:none}
+.btn.alt{background:var(--y);color:#0a2e22}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+section{padding:48px 0}
+.hero{display:grid;gap:28px;align-items:center;padding:36px 0}
+@media(min-width:800px){.hero{grid-template-columns:1.2fr 1fr}}
+.clock{background:var(--g);color:#fff;border-radius:32px;padding:30px;text-align:center}
+.clock .t{font-size:clamp(4rem,14vw,7rem);font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.clock .bar{height:10px;border-radius:9px;background:rgba(255,255,255,.3);margin:18px 0 8px;overflow:hidden}
+.clock .bar i{display:block;height:100%;width:0;background:var(--y);transition:width 1s linear}
+.clock small{display:block;opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.steps div:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--y);color:#0a2e22;font-weight:800;margin-bottom:10px}
+.usp{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.usp div{padding:6px 0 6px 16px;border-left:4px solid var(--g)}
+.usp p{margin:0;color:var(--mute)}
+.band{background:var(--ink);color:var(--bg);border-radius:28px;padding:34px}
+.band p{color:inherit;opacity:.85}
+.cats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.cat{display:block;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;text-decoration:none}
+.cat span{font-size:2.4rem}.cat p{color:var(--mute);margin:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column}
+.pr .e{font-size:3rem;text-align:center;background:var(--bg);border-radius:14px;padding:8px}
+.pr h3{margin:10px 0 0}.pr small{color:var(--mute)}
+.pr .p{font-weight:800;font-size:1.15rem;margin:6px 0 10px}
+.pr .b{display:flex;gap:6px;margin-top:auto}
+.pr .b button{flex:1;border:0;border-radius:12px;padding:9px 4px;font:inherit;font-weight:700;font-size:.85rem;cursor:pointer}
+.pr .b .a{background:var(--g);color:#fff}.pr .b .c{background:var(--y);color:#0a2e22}
+.eta{display:inline-block;background:var(--y);color:#0a2e22;border-radius:99px;padding:2px 10px;font-weight:700;font-size:.8rem}
+.nl{background:var(--g);color:#fff;border-radius:28px;padding:32px;margin:30px 0}
+.nl p{color:#fff}
+form.f{display:flex;flex-wrap:wrap;gap:8px}
+input{font:inherit;padding:13px 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);flex:1;min-width:200px}
+.ok{font-weight:700;margin-top:8px;min-height:1.4em}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:.9rem}
+footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.page{display:none}.page.on{display:block}
+@media(max-width:760px){
+ nav{position:fixed;left:0;right:0;bottom:0;margin:0;background:var(--card);border-top:1px solid var(--line);justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));z-index:30}
+ nav a{font-size:.72rem;padding:8px 6px;text-align:center}
+ header .w{justify-content:space-between}.cartbtn{margin-left:auto}
+}
+#drawer,#co{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:none;justify-content:flex-end}
+#drawer.on,#co.on{display:flex}
+.panel{background:var(--bg);width:min(440px,100%);height:100%;overflow:auto;padding:20px calc(20px) calc(20px + env(safe-area-inset-bottom,0px))}
+#co{justify-content:center;align-items:center}#co .panel{height:auto;max-height:92%;border-radius:24px;margin:10px}
+.li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.li .n{flex:1}.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-weight:800}
+.x{float:right;background:none;border:0;font-size:1.6rem;color:var(--ink);cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.2rem;margin:14px 0}
+.fm input{width:100%;margin-bottom:8px;border-radius:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<header><div class="w">
+<a class="logo" href="#home">tenmin<b>⚡</b></a>
+<nav id="nav"><a href="#home">Home</a><a href="#fresh">Fresh</a><a href="#essentials">Essentials</a><a href="#more">Late-night</a><a href="#story">Our story</a></nav>
+<button class="cartbtn" id="cb" aria-label="Open cart">Cart (<span id="cn">0</span>)</button>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="page" id="p-home"><div class="w">
+<div class="hero"><div>
+<h1>Groceries at your door in 10 minutes.</h1>
+<p>Milk for the chai, tomatoes for dinner, a charger you forgot. Order from the dark store near you; a rider is out the door while you’re still scrolling.</p>
+<div class="row"><a class="btn" href="#fresh">Shop fresh now</a><a class="btn ghost" href="#story">Why 10 minutes?</a></div></div>
+<div class="clock" aria-label="Ten minute countdown demo"><small>Your order, starting now</small><div class="t" id="clk">10:00</div><div class="bar"><i id="bar"></i></div><small id="stg">Packing at the store</small></div></div>
+
+<section><h2>From tap to doorbell</h2>
+<div class="steps"><div><h3>You order</h3><p>Pick from fresh, daily and late-night shelves.</p></div><div><h3>We pack</h3><p>A store a few streets away picks your items.</p></div><div><h3>Rider rides</h3><p>Short distance, no detours, live tracking.</p></div><div><h3>Doorbell</h3><p>Delivered while the kettle is still warm.</p></div></div></section>
+
+<section><h2>Why people switch</h2>
+<div class="usp"><div><h3>Hyperlocal stores</h3><p>Small dark stores close to you keep trips short.</p></div><div><h3>Fresh first</h3><p>Produce and dairy are restocked through the day.</p></div><div><h3>Everything in one cart</h3><p>Food, home, tech and gifts in one order.</p></div><div><h3>Open late</h3><p>Late-night cravings have their own shelf.</p></div></div></section>
+
+<section><h2>Start with what you need</h2>
+<div class="cats"><a class="cat" href="#fresh"><span>🥬</span><h3>Fresh</h3><p>Fruit, veg, dairy, bakery</p></a><a class="cat" href="#essentials"><span>🛒</span><h3>Daily essentials</h3><p>Snacks, drinks, pantry, home</p></a><a class="cat" href="#more"><span>🌙</span><h3>Late-night &amp; more</h3><p>Ice cream, cakes, gadgets, gifts</p></a></div></section>
+
+<div class="nl"><h2>Get first dibs on offers</h2><p>One short email when we add new stores and deals. No spam.</p><form class="f nlf"><input type="email" required placeholder="you@email.com" aria-label="Email address"><button class="btn alt">Subscribe</button></form><div class="ok"></div></div>
+</div></div>
+
+<!-- FRESH -->
+<div class="page" id="p-fresh"><div class="w"><section>
+<h1>Fresh, in 10.</h1><p>Fruit and veg you’d pick yourself, dairy kept cold, bread from the morning bake. We restock through the day so the shelf stays fresh, not stored.</p>
+<div class="band"><h3>Our fresh promise</h3><p>Don’t like it? Tell us in the app and we’ll make it right. (Demo policy for this concept store.)</p></div></section>
+<section style="padding-top:0"><h2>Fruit &amp; veg</h2><div class="grid" data-c="fv"></div></section>
+<section style="padding-top:0"><h2>Dairy &amp; bakery</h2><div class="grid" data-c="db"></div></section></div></div>
+
+<!-- ESSENTIALS -->
+<div class="page" id="p-essentials"><div class="w"><section>
+<h1>Daily essentials.</h1><p>Pantry staples, snacks and cold drinks, plus the home and personal care basics that always run out on a Sunday night.</p></section>
+<section style="padding-top:0"><h2>Pantry &amp; snacks</h2><div class="grid" data-c="pn"></div></section>
+<section style="padding-top:0"><h2>Home, care &amp; pets</h2><div class="grid" data-c="hm"></div></section></div></div>
+
+<!-- LATE NIGHT -->
+<div class="page" id="p-more"><div class="w"><section>
+<h1>Late-night &amp; more.</h1><p>Cravings at 11pm, a birthday you forgot, a dead battery. The things you didn’t plan for, in 10 minutes.</p></section>
+<section style="padding-top:0"><h2>Cravings &amp; celebrations</h2><div class="grid" data-c="cr"></div></section>
+<section style="padding-top:0"><h2>Gadgets &amp; stationery</h2><div class="grid" data-c="gd"></div></section></div></div>
+
+<!-- STORY + LEGAL -->
+<div class="page" id="p-story"><div class="w">
+<section><h1>We started with a missing lemon.</h1>
+<p>Dinner was half done and the lemon was missing. Delivery meant waiting an hour, and driving meant leaving the stove. That small, annoying gap is why Tenmin exists.</p>
+<p>We believe the things you need right now should arrive right now. So we built small stores close to homes, packed for speed, and made fresh food the heart of the shelf.</p></section>
+<section style="padding-top:0"><h2>How 10 minutes works</h2>
+<div class="steps"><div><h3>Close stores</h3><p>Short distance is the whole secret.</p></div><div><h3>Smart shelves</h3><p>Items placed by how often you buy them.</p></div><div><h3>Fast packing</h3><p>Picked in minutes, checked once.</p></div><div><h3>Rider handoff</h3><p>Straight to your door with live tracking.</p></div></div>
+<p style="margin-top:20px"><a class="btn" href="#fresh">Try your first order</a></p></section>
+<section style="padding-top:0"><h2>About, Terms &amp; Privacy</h2>
+<details open><summary>About us</summary><p>Tenmin is a concept quick-commerce brand built around fresh food, daily needs and late-night essentials. Contact: hello@tenmin.example</p></details>
+<details><summary>Terms &amp; conditions</summary><p>This is a demo store. Prices, stock and delivery times are illustrative, and no real orders are fulfilled or payments taken. Real delivery times depend on distance, weather and store load. Products can be replaced or refunded if unavailable.</p></details>
+<details><summary>Privacy policy</summary><p>We collect only what is needed to take an order (name, phone, address) and your email if you subscribe. We never sell your data. You can unsubscribe at any time. In this demo, nothing you type is sent anywhere.</p></details>
+<details><summary>Delivery &amp; refunds</summary><p>Free delivery over ₹199, otherwise ₹25. Damaged or wrong item? Report it within 24 hours for a refund or replacement.</p></details></section>
+</div></div>
+</main>
+
+<footer><div class="w"><span>© 2026 Tenmin · Demo store</span><span><a href="#story">About</a> · <a href="#story">Terms</a> · <a href="#story">Privacy</a></span></div>
+<div class="w" style="margin-top:12px"><form class="f nlf" style="width:100%;max-width:460px"><input type="email" required placeholder="Email for updates" aria-label="Email for updates"><button class="btn">Join</button></form><div class="ok" style="width:100%"></div></div></footer>
+
+<div id="drawer"><div class="panel"><button class="x" id="dx" aria-label="Close cart">×</button><h2>Your cart</h2><div id="items"></div>
+<div class="tot"><span>Subtotal</span><span id="sub">₹0</span></div><p style="color:var(--mute);margin:0 0 12px" id="dl"></p>
+<button class="btn" style="width:100%" id="go">Checkout</button></div></div>
+
+<div id="co"><div class="panel"><button class="x" id="cx" aria-label="Close checkout">×</button>
+<div id="cof"><h2>Checkout</h2><p id="cos"></p>
+<form class="fm" id="ff"><input required placeholder="Full name" aria-label="Full name"><input required type="tel" placeholder="Phone number" aria-label="Phone"><input required placeholder="Delivery address" aria-label="Address">
+<p style="color:var(--mute);font-size:.85rem">Demo store: no payment is taken. Pay on delivery.</p>
+<button class="btn" style="width:100%">Place order</button></form></div>
+<div id="cod" style="display:none"><h2>Order placed ⚡</h2><p>Thanks! In a real store, a rider would be on the way right now. This is a demo, so nothing was charged or shipped.</p><a class="btn" href="#home" id="cdone">Back to shop</a></div></div></div>
+
+<script>
+const P=[
+["fv","Bananas","6 pcs",49,"🍌"],["fv","Tomatoes","500 g",32,"🍅"],["fv","Spinach","1 bunch",25,"🥬"],["fv","Apples","4 pcs",120,"🍎"],["fv","Strawberries","200 g",99,"🍓"],["fv","Avocado","2 pcs",79,"🥑"],["fv","Lemons","6 pcs",30,"🍋"],["fv","Onions","1 kg",45,"🧅"],
+["db","Milk","1 L",68,"🥛"],["db","Eggs","6 pcs",54,"🥚"],["db","Paneer","200 g",85,"🧀"],["db","Curd","400 g",40,"🥣"],["db","Bread","400 g",45,"🍞"],["db","Croissant","1 pc",59,"🥐"],["db","Butter","100 g",58,"🧈"],["db","Fresh juice","250 ml",70,"🧃"],
+["pn","Instant noodles","1 pack",15,"🍜"],["pn","Potato chips","1 pack",20,"🍟"],["pn","Cola","750 ml",40,"🥤"],["pn","Biscuits","1 pack",30,"🍪"],["pn","Atta","5 kg",260,"🌾"],["pn","Tea","250 g",130,"☕"],["pn","Rice","1 kg",75,"🍚"],["pn","Cooking oil","1 L",155,"🫒"],
+["hm","Dish soap","500 ml",99,"🧴"],["hm","Toothpaste","150 g",89,"🪥"],["hm","Tissue rolls","4 rolls",70,"🧻"],["hm","Detergent","1 kg",180,"🧺"],["hm","Pet food","1 kg",180,"🐶"],["hm","Baby diapers","20 pcs",450,"🍼"],["hm","Hand wash","200 ml",85,"🧼"],["hm","Trash bags","30 pcs",75,"🗑️"],
+["cr","Ice cream tub","500 ml",199,"🍨"],["cr","Chocolate bar","1 pc",80,"🍫"],["cr","Energy drink","250 ml",125,"⚡"],["cr","Birthday cake","500 g",399,"🎂"],["cr","Balloons","pack of 20",99,"🎈"],["cr","Gift box","1 pc",499,"🎁"],["cr","Popcorn","1 tub",60,"🍿"],["cr","Frozen fries","400 g",110,"🍟"],
+["gd","Charging cable","1 m",299,"🔌"],["gd","AA batteries","4 pcs",120,"🔋"],["gd","Notebook","1 pc",60,"📓"],["gd","Pens","pack of 5",50,"🖊️"],["gd","Earphones","1 pc",499,"🎧"],["gd","Power bank","10000 mAh",999,"📱"],["gd","Phone stand","1 pc",199,"📲"],["gd","LED bulb","9 W",110,"💡"]
+].map((p,i)=>({id:i,c:p[0],n:p[1],u:p[2],p:p[3],e:p[4]}));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let cart={};
+document.querySelectorAll(".grid").forEach(g=>{g.innerHTML=P.filter(p=>p.c==g.dataset.c).map(p=>`<div class="pr"><div class="e" aria-hidden="true">${p.e}</div><h3>${p.n}</h3><small>${p.u}</small> <span class="eta">10 min</span><div class="p">₹${p.p}</div><div class="b"><button class="a" data-a="${p.id}">Add to cart</button><button class="c" data-b="${p.id}">Buy now</button></div></div>`).join("")});
+const FREE=199,FEE=25;
+function sum(){return Object.keys(cart).reduce((s,i)=>s+P[i].p*cart[i],0)}
+function render(){
+ const k=Object.keys(cart);$("#cn").textContent=k.reduce((s,i)=>s+cart[i],0);
+ $("#items").innerHTML=k.length?k.map(i=>`<div class="li"><span style="font-size:1.8rem">${P[i].e}</span><div class="n"><b>${P[i].n}</b><br><small>${P[i].u} · ₹${P[i].p}</small></div><div class="q"><button data-m="${i}" aria-label="Less">−</button> ${cart[i]} <button data-pl="${i}" aria-label="More">+</button></div></div>`).join(""):"<p>Your cart is empty. Add something fresh.</p>";
+ const s=sum();$("#sub").textContent="₹"+s;
+ $("#dl").textContent=s?(s>=FREE?"Free delivery unlocked.":"Add ₹"+(FREE-s)+" more for free delivery (else ₹"+FEE+")."):"";
+ $("#go").disabled=!s;$("#go").style.opacity=s?1:.5;
+}
+function add(i){cart[i]=(cart[i]||0)+1;render()}
+function open(el,on){$(el).classList.toggle("on",on)}
+function checkout(){const s=sum();if(!s)return;open("#drawer",false);const f=s>=FREE?0:FEE;$("#cos").textContent=`${Object.values(cart).reduce((a,b)=>a+b,0)} items · ₹${s} + delivery ₹${f} = ₹${s+f}`;$("#cof").style.display="";$("#cod").style.display="none";open("#co",true)}
+document.addEventListener("click",e=>{
+ const t=e.target;
+ if(t.dataset.a!=null)add(t.dataset.a);
+ if(t.dataset.b!=null){add(t.dataset.b);checkout()}
+ if(t.dataset.pl!=null)add(t.dataset.pl);
+ if(t.dataset.m!=null){const i=t.dataset.m;if(--cart[i]<=0)delete cart[i];render()}
+ if(t.id=="dx"||t.id=="drawer")open("#drawer",false);
+ if(t.id=="cx"||t.id=="co")open("#co",false);
+ if(t.id=="cdone")open("#co",false);
+});
+$("#cb").onclick=()=>open("#drawer",true);$("#go").onclick=checkout;
+$("#ff").onsubmit=e=>{e.preventDefault();cart={};render();$("#cof").style.display="none";$("#cod").style.display="";e.target.reset()};
+$$(".nlf").forEach(f=>f.onsubmit=e=>{e.preventDefault();f.parentElement.querySelector(".ok").textContent="You’re in! (Demo: nothing was sent.)";f.reset()});
+const pages=["home","fresh","essentials","more","story"];
+function route(){let h=location.hash.slice(1);if(!pages.includes(h))h="home";
+ $$(".page").forEach(p=>p.classList.toggle("on",p.id=="p-"+h));
+ $$("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+h));scrollTo(0,0)}
+addEventListener("hashchange",route);route();render();
+let sec=600;const bar=$("#bar"),clk=$("#clk"),stg=$("#stg");
+const stages=[[600,"Packing at the store"],[480,"Rider picks up"],[240,"On the way"],[60,"Almost there"]];
+setInterval(()=>{sec=sec>0?sec-1:600;clk.textContent=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");bar.style.width=((600-sec)/6)+"%";
+ stg.textContent=sec==0?"Delivered!":stages.filter(s=>sec<=s[0]).pop()[1]},1000);
+</script></body></html>
